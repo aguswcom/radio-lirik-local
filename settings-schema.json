@@ -1,0 +1,7 @@
+{
+  "player": {"type": "entry", "default": "rhythmbox", "description": "Nama player MPRIS (rhythmbox, vlc, audacious, ...)"},
+  "scale": {"type": "scale", "default": 1.0, "min": 0.7, "max": 1.6, "step": 0.05, "description": "Ukuran radio"},
+  "offset": {"type": "spinbutton", "default": 0.0, "min": -10, "max": 10, "step": 0.1, "units": "detik", "description": "Geser lirik (positif = lebih cepat muncul)"},
+  "font-size": {"type": "spinbutton", "default": 14, "min": 10, "max": 20, "step": 1, "description": "Ukuran huruf lirik aktif"},
+  "color": {"type": "colorchooser", "default": "rgb(255,214,130)", "description": "Warna lirik aktif"}
+}
