@@ -1,5 +1,3 @@
-# radio-lirik-local
-
 # Radio Lirik
 
 Desklet Cinnamon berbentuk radio kayu lama. Mengendalikan pemutar musik lewat MPRIS dan menampilkan lirik dari file `.lrc`.
