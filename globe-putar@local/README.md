@@ -2,6 +2,7 @@
 
 Globe yang berputar pelan di atas gambar globe pada wallpaper rak kayu, layar 1366x768.
 Wallpaper atau resolusi lain tidak akan pas. 
+
 ![](icon.png)
 
 Pasang:
