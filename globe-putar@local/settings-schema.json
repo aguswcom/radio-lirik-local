@@ -1,0 +1,3 @@
+{
+  "period": {"type": "spinbutton", "default": 45, "min": 15, "max": 90, "step": 5, "units": "detik", "description": "Lama satu putaran"}
+}
