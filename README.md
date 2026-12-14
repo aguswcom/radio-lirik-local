@@ -86,7 +86,7 @@ Keterangan lengkap ada di README masing-masing folder.
  
 - Peta globe: [Natural Earth](https://www.naturalearthdata.com/)
 - Data cuaca: [Open-Meteo](https://open-meteo.com/)
-- Dibuat dengan bantuan Claude
+- Dibuat dengan  Claude dan ChatGPT
  
 ## Kontak
  
