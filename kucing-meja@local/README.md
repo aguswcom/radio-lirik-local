@@ -1,6 +1,6 @@
 # Kucing Meja
 
-Desklet Cinnamon. Belum diverifikasi di Cinnamon asli.
+Desklet Cinnamon. 
 ![](kucingaksi.png)
 
 | Keadaan | Tingkah kucing |
