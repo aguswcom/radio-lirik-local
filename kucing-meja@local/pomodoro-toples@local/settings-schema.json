@@ -1,7 +1,0 @@
-{
-  "focus": {"type": "spinbutton", "default": 25, "min": 1, "max": 90, "step": 1, "units": "menit", "description": "Lama fokus"},
-  "short-break": {"type": "spinbutton", "default": 5, "min": 1, "max": 30, "step": 1, "units": "menit", "description": "Istirahat pendek"},
-  "long-break": {"type": "spinbutton", "default": 15, "min": 1, "max": 60, "step": 1, "units": "menit", "description": "Istirahat panjang (tiap 4 sesi fokus)"},
-  "sound": {"type": "checkbox", "default": true, "description": "Bunyi saat sesi selesai"},
-  "scale": {"type": "scale", "default": 1.0, "min": 0.7, "max": 2.0, "step": 0.05, "description": "Ukuran toples"}
-}
