@@ -1,0 +1,35 @@
+{
+  "skin": {
+    "type": "combobox",
+    "default": "oren",
+    "description": "Warna kucing",
+    "options": {
+      "Mujair (loreng)": "mujair",
+      "Oren": "oren",
+      "Hitam": "hitam",
+      "Putih": "putih",
+      "Sapi (hitam putih)": "sapi",
+      "Telon (tiga warna)": "telon",
+      "Abu-abu": "abu",
+      "Siam": "siam"
+    }
+  },
+  "scale": {
+    "type": "scale",
+    "default": 1.0,
+    "min": 0.7,
+    "max": 2.0,
+    "step": 0.1,
+    "description": "Ukuran kucing"
+  },
+  "player": {
+    "type": "entry",
+    "default": "rhythmbox",
+    "description": "Player musik yang diikuti (MPRIS)"
+  },
+  "follow-audio": {
+    "type": "checkbox",
+    "default": true,
+    "description": "Goyang mengikuti suara musik"
+  }
+}
