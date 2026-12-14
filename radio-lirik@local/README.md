@@ -2,8 +2,10 @@
 
 Desklet Cinnamon berbentuk radio kayu lama. Mengendalikan pemutar musik lewat MPRIS dan menampilkan lirik dari file `.lrc`.
 
+![](radio.png)
+
 Dibuat untuk LMDE dengan Cinnamon 6 dan Rhythmbox.
-**Status:** versi 1.1, hanya diuji dengan tes tiruan, belum diverifikasi di Cinnamon asli.
+**Status:** versi 1.1.
 
 ## Fitur
 
