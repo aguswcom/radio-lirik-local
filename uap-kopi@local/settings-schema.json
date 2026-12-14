@@ -1,0 +1,4 @@
+{
+  "scale": {"type": "scale", "default": 1.0, "min": 0.6, "max": 2.0, "step": 0.05, "description": "Ukuran uap"},
+  "show-percent": {"type": "checkbox", "default": true, "description": "Tampilkan angka CPU"}
+}

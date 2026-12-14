@@ -1,0 +1,10 @@
+{
+  "uuid": "uap-kopi@local",
+  "name": "Uap Kopi",
+  "description": "Uap di atas cangkir yang menebal saat CPU sibuk",
+  "version": "1.1",
+  "prevent-decorations": true,
+  "max-instances": "1",
+  "author": "agusw.com@gmail.com",
+  "contributors": "agusw.com@gmail.com"
+}
