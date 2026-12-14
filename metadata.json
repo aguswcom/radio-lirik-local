@@ -1,8 +1,0 @@
-{
-  "uuid": "radio-lirik@local",
-  "name": "Radio Lirik",
-  "description": "Radio klasik: pengendali Rhythmbox (MPRIS) dengan lirik LRC",
-  "version": "1.0",
-  "prevent-decorations": true,
-  "max-instances": "1"
-}
