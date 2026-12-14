@@ -1,0 +1,5 @@
+{
+  "city": {"type": "entry", "default": "Jakarta", "description": "Kota untuk cuaca"},
+  "weather": {"type": "combobox", "default": "auto", "description": "Cuaca", "options": {"Otomatis dari internet": "auto", "Selalu cerah": "cerah", "Selalu hujan": "hujan"}},
+  "time": {"type": "combobox", "default": "auto", "description": "Suasana (untuk mencoba)", "options": {"Ikut jam komputer": "auto", "Siang": "siang", "Sore": "sore", "Malam": "malam"}}
+}

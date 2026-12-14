@@ -1,0 +1,10 @@
+{
+  "uuid": "jendela-langit@local",
+  "name": "Jendela Langit",
+  "description": "Kaca jendela wallpaper berubah mengikuti waktu dan cuaca",
+  "version": "1.1",
+  "prevent-decorations": true,
+  "max-instances": "1",
+  "author": "agusw.com@gmail.com",
+  "contributors": "agusw.com@gmail.com"
+}
